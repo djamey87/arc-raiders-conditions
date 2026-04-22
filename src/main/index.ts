@@ -21,10 +21,10 @@ async function doFetch(): Promise<void> {
 
 function createWindow(): void {
   mainWindow = new BrowserWindow({
-    width: 700,
-    height: 520,
-    minWidth: 500,
-    minHeight: 400,
+    width: 900,
+    height: 640,
+    minWidth: 700,
+    minHeight: 500,
     show: false,
     title: 'Arc Raiders — Map Conditions',
     webPreferences: {
